@@ -157,6 +157,20 @@ a.video:hover::after{background-color:var(--oxido)}
 .lead-record .antes .video{aspect-ratio:16/9}.lead-record .antes .video:has(iframe){grid-column:1/-1}.lead-record .antes h3{font-size:1.2rem;line-height:1.15}.lead-record .antes p{margin:0 0 4px;font-size:1rem;line-height:1.4}
 .lead-record .antes .video img{object-position:center}
 .contrast .video{margin-top:18px}
+.sectors button{display:flex}.sectors small{flex:none;line-height:inherit}
+.stage{scroll-margin-top:62px}
+@media(max-width:720px){
+ .stage{height:clamp(270px,78vw,430px)}
+ .pin{width:29px;height:29px;font-size:15px}
+ .map-frame{grid-template-rows:auto auto auto}
+ .map-controls{top:auto;bottom:10px;right:10px;flex-direction:row}.map-controls button{width:42px;height:42px}
+ .popover.below{position:relative;width:auto;max-height:none;overflow:visible;border:0;border-top:3px solid var(--limo);box-shadow:none}
+ .popover.below .media img{height:auto;aspect-ratio:16/9}
+ .legend{flex-direction:column}
+ .sectors button{padding:11px 0}
+}
+@media(hover:none){.pin .pin-name{display:none}}
+@media(max-width:720px){.legend span{display:flex;align-items:baseline}.legend i{flex:none;transform:translateY(-4px)}}
 </style></head><body><a class="skip-link" href="#que-paso">Saltar al contenido</a><main>
 <header class="mast"><svg aria-hidden="true" class="water" preserveAspectRatio="none" viewBox="0 0 1200 700">
 <defs>
@@ -173,7 +187,7 @@ a.video:hover::after{background-color:var(--oxido)}
 <p>La alerta sanitaria, la orden de no regar con esa agua y la paralización de la mina llegaron 24 días después.&nbsp;<a class="ref-mark" aria-label="Fuente 2: Ministerio de Salud, comunicado de la alerta sanitaria, 19 dic." title="Ministerio de Salud, comunicado de la alerta sanitaria, 19 dic." href="#fuente-2" id="cita-2-1">[2]</a><a class="ref-mark" aria-label="Fuente 3: Dirección General de Aguas, resolución 2425: cierre de bocatomas, 19 dic." title="Dirección General de Aguas, resolución 2425: cierre de bocatomas, 19 dic." href="#fuente-3" id="cita-3-1">[3]</a><a class="ref-mark" aria-label="Fuente 4: Segundo Tribunal Ambiental autoriza la paralización, 19 dic." title="Segundo Tribunal Ambiental autoriza la paralización, 19 dic." href="#fuente-4" id="cita-4-1">[4]</a></p>
 <p class="water-key">Ilustración. El agua café del río Molina se junta con la verde del estero San Francisco y nace el Mapocho.</p>
 </header>
-<nav aria-label="Contenido" class="contents"><a href="#que-paso">Qué pasó</a><a href="#registros">Videos</a><a href="#que-hacer">Qué hacer</a><a href="#expertos">Los expertos</a><a href="#agua">Los metales</a><a href="#empresa">La empresa</a><a href="#gobierno">El Gobierno</a><a href="#recorrido">Mapa</a><a href="#pendiente">Lo que falta saber</a></nav>
+<nav aria-label="Contenido" class="contents"><a href="#que-paso">Qué pasó</a><a href="#recorrido">Mapa</a><a href="#registros">Videos</a><a href="#que-hacer">Qué hacer</a><a href="#expertos">Los expertos</a><a href="#agua">Los metales</a><a href="#empresa">La empresa</a><a href="#gobierno">El Gobierno</a><a href="#pendiente">Lo que falta saber</a></nav>
 <section id="que-paso"><div class="two"><h2>Qué pasó</h2><div>
 <p class="lead">Los Bronces es una mina de cobre en la cordillera, sobre Santiago. Para separar el cobre de la roca usa una solución ácida, que en el proceso se carga de metales.</p>
 <p>En la madrugada del 25 de noviembre una falla detuvo las bombas y esa solución rebasó un muro de contención. Durante más de tres horas bajó hacia el estero San Francisco, uno de los dos cauces que forman el Mapocho.&nbsp;<a class="ref-mark" aria-label="Fuente 5: SMA, memorándum 40: reconstrucción del primer rebalse" title="SMA, memorándum 40: reconstrucción del primer rebalse" href="#fuente-5" id="cita-5-1">[5]</a><a class="ref-mark" aria-label="Fuente 6: SMA, formulación de cargos: duración del primer rebalse" title="SMA, formulación de cargos: duración del primer rebalse" href="#fuente-6" id="cita-6-1">[6]</a></p>
@@ -181,6 +195,29 @@ a.video:hover::after{background-color:var(--oxido)}
 <p>Seis de las ocho plantas que producen agua potable para Lo Barnechea, Vitacura y Las Condes dejaron de funcionar. Esas comunas reciben agua del río Maipo y de pozos.&nbsp;<a class="ref-mark" aria-label="Fuente 8: Cronología y primera declaración del Presidente · Canal 9, 21 dic." title="Cronología y primera declaración del Presidente · Canal 9, 21 dic." href="#fuente-8" id="cita-8-1">[8]</a><a class="ref-mark" aria-label="Fuente 9: 26 días de descargas · El Periodista, 21 dic." title="26 días de descargas · El Periodista, 21 dic." href="#fuente-9" id="cita-9-1">[9]</a></p>
 <p>La empresa dice que detuvo las descargas la noche del 20 de diciembre.&nbsp;<a class="ref-mark" aria-label="Fuente 10: Anglo American informa que detuvo las descargas · Cooperativa, 21 dic." title="Anglo American informa que detuvo las descargas · Cooperativa, 21 dic." href="#fuente-10" id="cita-10-1">[10]</a> Los metales que ya llegaron al río pueden quedarse en el fondo durante años, según los especialistas citados más abajo.</p>
 </div></div></section>
+<section id="recorrido"><h2>El camino del agua hasta el mar</h2>
+<p class="lead">Toca un número para ver qué se midió o se grabó en cada lugar.</p>
+<div class="atlas-workbench"><figure class="map-frame" id="mapa"><div class="stage" id="stage">
+<canvas aria-label="Mapa ilustrado de la cuenca. El San Francisco y el Molina forman el Mapocho. En El Monte el Mapocho se une al Maipo, que desemboca entre San Antonio y Santo Domingo. Use las flechas para desplazar y más y menos para acercar." id="map" role="img" tabindex="0"></canvas>
+<div aria-hidden="true" class="north">N<i></i></div><div aria-hidden="true" class="scale"><span id="scale-number"></span><b id="scale-line"></b></div>
+<div aria-label="Controles del mapa" class="map-controls"><button aria-label="Acercar" id="zoom-in" type="button">+</button><button aria-label="Alejar" id="zoom-out" type="button">−</button><button aria-label="Ver toda la cuenca" id="reset" title="Ver toda la cuenca" type="button">↖</button></div>
+<div class="pins" id="pins"></div>
+<article aria-label="Registro del sector" class="popover" hidden="" id="popover">
+<button aria-label="Cerrar ficha" class="pop-close" id="close-place" type="button">×</button>
+<header class="pop-head"><span class="status" id="place-status"></span><h2 id="place-title" tabindex="-1"></h2></header>
+<figure class="media" hidden="" id="place-media">
+<a aria-label="Abrir el registro original" class="media-link" id="media-link" rel="noopener" target="_blank"><img alt="" id="photo"/><span class="image-fallback" hidden="" id="image-fallback">↗ Abrir el registro original</span></a>
+<figcaption id="photo-caption"></figcaption>
+<div class="controls-photo" hidden="" id="photo-nav"><button aria-label="Imagen anterior" id="photo-prev" type="button">←</button><span id="photo-index"></span><button aria-label="Imagen siguiente" id="photo-next" type="button">→</button></div>
+</figure>
+<div class="pop-details"><p id="place-info"></p><div id="place-links"></div></div>
+</article>
+</div>
+<figcaption class="legend"><span><i></i>Río</span><span><i class="confirmed"></i>Con derrames, muestras o imágenes</span><span><i class="possible"></i>Ruta hacia el mar</span></figcaption></figure>
+<aside aria-label="Lugares y capas del mapa" class="layer-panel"><h3>De la mina al mar</h3><ol class="sectors" id="sectors"></ol>
+<fieldset class="layer-controls"><legend class="skip-link">Capas del mapa</legend><label><input id="show-regadio" type="checkbox"/>Canales de riego</label><label><input id="show-habitat" type="checkbox"/>Flora y fauna</label>
+<input checked id="show-relief" type="checkbox" hidden/><input checked id="show-comunas" type="checkbox" hidden/><a hidden id="irrigation-note" href="https://geoportal.cl/geoportal/catalog/44124/servicio-web-de-mapas-infraestructura-de-riego">Catastro de riego</a></fieldset></aside></div>
+<p class="who" style="margin-top:8px">Mapa ilustrado. Relieve de Esri y colaboradores.</p></section>
 <section id="registros"><h2>Lo que grabaron vecinos y prensa</h2>
 <article class="lead-record"><a class="video fuera" href="https://www.youtube.com/watch?v=7lqgvIi1ftU" rel="noopener" target="_blank"><img alt="Una carpa agoniza en el agua turbia del Mapocho, en El Monte" src="https://i.ytimg.com/vi/7lqgvIi1ftU/oardefault.jpg"/><span>Ver en YouTube ↗</span></a>
 <div><h3>Carpas agonizan en el Mapocho</h3>
@@ -264,29 +301,6 @@ a.video:hover::after{background-color:var(--oxido)}
 <h3 class="big">Cómo se defiende el Gobierno</h3>
 <p>Sostiene que Anglo American es la única responsable, que los cargos salieron en tres semanas cuando el promedio supera los 500 días y que la paralización se renovará si hace falta.&nbsp;<a class="ref-mark" aria-label="Fuente 9: 26 días de descargas · El Periodista, 21 dic." title="26 días de descargas · El Periodista, 21 dic." href="#fuente-9" id="cita-9-3">[9]</a> Campos afirma que los ministerios trabajan coordinados «desde el día 25 de noviembre».&nbsp;<a class="ref-mark" aria-label="Fuente 48: Declaraciones del ministro Campos · T13, 21 dic." title="Declaraciones del ministro Campos · T13, 21 dic." href="#fuente-48" id="cita-48-2">[48]</a> El exsubsecretario Rodrigo Ubilla (RN) considera que la respuesta «fue oportuna».&nbsp;<a class="ref-mark" aria-label="Fuente 52: Evaluaciones de la respuesta del Gobierno · Cooperativa, 21 dic." title="Evaluaciones de la respuesta del Gobierno · Cooperativa, 21 dic." href="#fuente-52" id="cita-52-1">[52]</a></p>
 <p>El gobernador de Santiago, Claudio Orrego, opina lo contrario: «Hoy, a casi un mes, llegan tarde y se quedan cortos».&nbsp;<a class="ref-mark" aria-label="Fuente 53: Orrego: «Llegan tarde y se quedan cortos» · Meganoticias, 21 dic." title="Orrego: «Llegan tarde y se quedan cortos» · Meganoticias, 21 dic." href="#fuente-53" id="cita-53-1">[53]</a> La Contraloría pidió explicaciones a la SMA y a la Superintendencia de Servicios Sanitarios.&nbsp;<a class="ref-mark" aria-label="Fuente 9: 26 días de descargas · El Periodista, 21 dic." title="26 días de descargas · El Periodista, 21 dic." href="#fuente-9" id="cita-9-4">[9]</a></p></section>
-<section id="recorrido"><h2>El camino del agua hasta el mar</h2>
-<p class="lead">Toca un número para ver qué se midió o se grabó en cada lugar.</p>
-<div class="atlas-workbench"><figure class="map-frame" id="mapa"><div class="stage" id="stage">
-<canvas aria-label="Mapa ilustrado de la cuenca. El San Francisco y el Molina forman el Mapocho. En El Monte el Mapocho se une al Maipo, que desemboca entre San Antonio y Santo Domingo. Use las flechas para desplazar y más y menos para acercar." id="map" role="img" tabindex="0"></canvas>
-<div aria-hidden="true" class="north">N<i></i></div><div aria-hidden="true" class="scale"><span id="scale-number"></span><b id="scale-line"></b></div>
-<div aria-label="Controles del mapa" class="map-controls"><button aria-label="Acercar" id="zoom-in" type="button">+</button><button aria-label="Alejar" id="zoom-out" type="button">−</button><button aria-label="Ver toda la cuenca" id="reset" title="Ver toda la cuenca" type="button">↖</button></div>
-<div class="pins" id="pins"></div>
-<article aria-label="Registro del sector" class="popover" hidden="" id="popover">
-<button aria-label="Cerrar ficha" class="pop-close" id="close-place" type="button">×</button>
-<header class="pop-head"><span class="status" id="place-status"></span><h2 id="place-title" tabindex="-1"></h2></header>
-<figure class="media" hidden="" id="place-media">
-<a aria-label="Abrir el registro original" class="media-link" id="media-link" rel="noopener" target="_blank"><img alt="" id="photo"/><span class="image-fallback" hidden="" id="image-fallback">↗ Abrir el registro original</span></a>
-<figcaption id="photo-caption"></figcaption>
-<div class="controls-photo" hidden="" id="photo-nav"><button aria-label="Imagen anterior" id="photo-prev" type="button">←</button><span id="photo-index"></span><button aria-label="Imagen siguiente" id="photo-next" type="button">→</button></div>
-</figure>
-<div class="pop-details"><p id="place-info"></p><div id="place-links"></div></div>
-</article>
-</div>
-<figcaption class="legend"><span><i></i>Río</span><span><i class="confirmed"></i>Con derrames, muestras o imágenes</span><span><i class="possible"></i>Ruta hacia el mar</span></figcaption></figure>
-<aside aria-label="Lugares y capas del mapa" class="layer-panel"><h3>De la mina al mar</h3><ol class="sectors" id="sectors"></ol>
-<fieldset class="layer-controls"><legend class="skip-link">Capas del mapa</legend><label><input id="show-regadio" type="checkbox"/>Canales de riego</label><label><input id="show-habitat" type="checkbox"/>Flora y fauna</label>
-<input checked id="show-relief" type="checkbox" hidden/><input checked id="show-comunas" type="checkbox" hidden/><a hidden id="irrigation-note" href="https://geoportal.cl/geoportal/catalog/44124/servicio-web-de-mapas-infraestructura-de-riego">Catastro de riego</a></fieldset></aside></div>
-<p class="who" style="margin-top:8px">Mapa ilustrado. <a href="https://services3.arcgis.com/IyMwgp3BPBycEJQw/ArcGIS/rest/services/LIMITE_COMUNAL_IDE_2023/FeatureServer/0" id="commune-status">Límites comunales · IDE Chile</a>. Relieve de Esri y colaboradores.</p></section>
 <section id="pendiente"><h2>Lo que la población todavía no sabe</h2>
 <ul class="asks">
 <li><h3>¿Con qué agua se regó?</h3><p>Qué canales captaron agua del Mapocho entre el 25 de noviembre y el 19 de diciembre, y qué muestran los análisis de esos suelos y cultivos.</p></li>
@@ -464,6 +478,7 @@ function mapText(text, point, variant="town", rotation=0){
     town:["italic 14px 'Source Serif 4', Georgia","#50625a"],
     commune:["600 11px Archivo, system-ui","#4d453d"],
     water:["italic 16px 'Source Serif 4', Georgia","#3d6a6d"],
+    seaSmall:["italic 17px 'Source Serif 4', Georgia","#4f756f"],
     field:["italic 25px 'Source Serif 4', Georgia","#6b8d87"],
     region:["11px Archivo, system-ui","#5b776b"]
   };
@@ -493,10 +508,14 @@ function rivers(){
   [2,6,9].forEach(i=>arrowAt(river.san,i,"#96371f"));
   [2,6,10,13].forEach(i=>arrowAt(documented,i,"#96371f"));
   [4,10,16,22,30,34].forEach(i=>arrowAt(downstream,i,"#6d5a45"));
-  mapText("Océano Pacífico",[-71.79,-33.497],"field",-.13);
-  mapText("río Mapocho",[-70.743,-33.389],"water");
-  mapText("río Maipo",[-71.34,-33.716],"water",.09);
-  mapText("río Molina",[-70.221,-33.406],"water",-.15);
+  const seaEdge=project([-71.64,-33.497])[0];
+  if(seaEdge>200){
+    const [sx,sy]=project([-71.79,-33.497]);
+    mapText("Océano Pacífico",unproject(Math.min(seaEdge-100,Math.max(100,sx)),sy),"field",-.13);
+  }else if(seaEdge>24)mapText("Océano Pacífico",unproject(Math.max(15,seaEdge*.36),height*.45),width<560?"seaSmall":"field",-Math.PI/2);
+  riverName("río Mapocho",[-70.743,-33.389]);
+  riverName("río Maipo",width<560?[-71.2,-33.79]:[-71.34,-33.716],.09);
+  riverName("río Molina",[-70.221,-33.406],-.15);
 }
 function measure(){
   const rect=stage.getBoundingClientRect();
@@ -504,17 +523,27 @@ function measure(){
   const pixel=Math.min(2,window.devicePixelRatio||1);
   canvas.width=Math.round(width*pixel);canvas.height=Math.round(height*pixel);
   ctx.setTransform(pixel,0,0,pixel,0,0);
+  // En pantallas angostas la ficha va debajo del mapa para no taparlo.
+  const narrow=width<560;
+  if(narrow!==popup.classList.contains("below")){
+    popup.classList.toggle("below",narrow);
+    if(narrow)stage.after(popup);else stage.append(popup);
+    popup.style.cssText="";
+  }
   homeZoom=Math.min((width-34)/((bounds.east-bounds.west)*cosLat), (height-74)/(bounds.north-bounds.south));
 }
 function render(){
   frame=0;if(!width)return;
   constrainView();
+  pinSpots=spreadPins();
   terrain();paintCommuneEdges();paintRaster(layersByRaster.irrigation);rivers();paintCommuneLabels();
   byId("zoom-out").disabled=view.zoom<=homeZoom+.001;
+  const spots=pinSpots;
+  paintLeaders(spots);
   for (const place of places){
     const [x,y]=project(place.point);
-    const mark=markers.get(place.id);
-    mark.style.left=x+"px";mark.style.top=y+"px";
+    const mark=markers.get(place.id), spot=spots.get(place.id)||{x,y};
+    mark.style.left=spot.x+"px";mark.style.top=spot.y+"px";
     const replaced=layer.caudal && ["bronces","almendros","cabimbao"].includes(place.id) && active?.id!==place.id;
     mark.hidden=replaced||(place.overlay&&!layer[place.group])||x<0||x>width||y<0||y>height;
   }
@@ -524,6 +553,48 @@ function render(){
   byId("scale-number").textContent=km+" km";
   byId("scale-line").style.width=km*view.zoom/111.32+"px";
   positionPopup();
+}
+// Separa los números que quedarían encimados y los une a su lugar con una línea.
+function spreadPins(){
+  const gap=width<560?31:36, half=gap/2, spots=new Map();
+  for(const place of places){
+    if(place.overlay)continue;
+    const [x,y]=project(place.point);
+    if(x<0||x>width||y<0||y>height)continue;
+    spots.set(place.id,{x,y,ax:x,ay:y});
+  }
+  const list=[...spots.values()];
+  for(let turn=0;turn<80;turn++){
+    let moved=false;
+    for(let i=0;i<list.length;i++)for(let j=i+1;j<list.length;j++){
+      const a=list[i],b=list[j];
+      let dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy);
+      if(d>=gap-.2)continue;
+      if(d<.5){dx=-1;dy=.3;d=1.05;}
+      const push=(gap-d)/2;
+      a.x-=dx/d*push;a.y-=dy/d*push;b.x+=dx/d*push;b.y+=dy/d*push;moved=true;
+    }
+    for(const s of list){s.x=Math.max(half,Math.min(width-half,s.x));s.y=Math.max(half,Math.min(height-half,s.y));}
+    if(!moved)break;
+  }
+  return spots;
+}
+let pinSpots=new Map();
+function underPin(x,y,w,h=12){
+  const r=width<560?15:17;
+  return [...pinSpots.values()].some(s=>Math.abs(s.x-x)<w/2+r&&Math.abs(s.y-y)<h/2+r-3);
+}
+function riverName(text,point,rotation=0){
+  const [x,y]=project(point), w=text.length*7.4;
+  if(x<w/2+4||x>width-w/2-4||underPin(x,y,w,14))return;
+  mapText(text,point,"water",rotation);
+}
+function paintLeaders(spots){
+  for(const s of spots.values()){
+    if(Math.hypot(s.x-s.ax,s.y-s.ay)<5)continue;
+    ctx.beginPath();ctx.moveTo(s.ax,s.ay);ctx.lineTo(s.x,s.y);ctx.lineWidth=1.3;ctx.strokeStyle="#5a4437";ctx.stroke();
+    ctx.beginPath();ctx.arc(s.ax,s.ay,3,0,Math.PI*2);ctx.fillStyle="#5a4437";ctx.fill();
+  }
 }
 function redraw(){if(!frame)frame=requestAnimationFrame(render);}
 const homeCenter = {lon:(bounds.west+bounds.east)/2-.018,lat:(bounds.north+bounds.south)/2};
@@ -546,7 +617,7 @@ function zoom(x,y,factor){
   constrainView();redraw();
 }
 function positionPopup(){
-  if(!active||popup.hidden)return;
+  if(!active||popup.hidden||popup.classList.contains("below"))return;
   const [x,y]=project(active.point);
   if(x<0||x>width||y<0||y>height){popup.style.visibility="hidden";return;}
   popup.style.visibility="visible";
@@ -592,15 +663,15 @@ function openPlace(place,focusMap=false,trigger=null){
   popup.hidden=false;
   if(focusMap){
     view.zoom=Math.max(view.zoom,homeZoom*(width<560?2.8:2.25));
-    view.lon=place.point[0]+(width<480?0:(width>700?110:45)/(view.zoom*cosLat));
-    view.lat=place.point[1]+(width<480?-90:15)/view.zoom;
+    view.lon=place.point[0]+(width<560?0:(width>700?110:45)/(view.zoom*cosLat));
+    view.lat=place.point[1]+(width<560?0:15)/view.zoom;
   }
   updateImage();redraw();
 }
 function openFromControl(place,trigger,event){
   const zoomToPlace=trigger!==markers.get(place.id);
   openPlace(place,zoomToPlace,trigger);
-  if(zoomToPlace)stage.scrollIntoView?.({block:"nearest"});
+  if(zoomToPlace)stage.scrollIntoView?.({block:width<560?"start":"nearest"});
   if(event?.detail===0)byId("place-title").focus({preventScroll:true});
 }
 function closePlace(restoreFocus=false){
@@ -759,6 +830,7 @@ function paintCommuneLabels() {
     const [x,y] = project(point);
     const labelWidth = name.length * 6 + 16;
     if (x < 17 || x > width-17 || y < 50 || y > height-14) continue;
+    if (underPin(x,y,labelWidth-16)) continue;
     if (used.some(label=>Math.abs(label.x-x) < (label.width+labelWidth)/2 && Math.abs(label.y-y) < 19)) continue;
     used.push({x,y,width:labelWidth});
     mapText(name,point,"commune");
@@ -768,7 +840,7 @@ communeToggle.onchange = () => {
   if (communeToggle.checked && !communes.length) loadCommunes();
   redraw();
 };
-if (communeToggle.checked) loadCommunes();
+
 
 </script><script>const tabs=[...document.querySelectorAll(".contents a")];
 const spots=tabs.map(tab=>document.querySelector(tab.hash));
